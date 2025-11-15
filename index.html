@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take Control of Your Finances</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="page active" id="intro-page">
+        <div class="header">
+            <h1>Take Control of Your Finances</h1>
+            <p>Little Pockets For Your Big Dreams!</p>
+        </div>
+        <div class="goals-list">
+            <div class="goal-card" data-goal="travel">
+                <span>Travel Escape</span>
+                <span class="goal-amount">Rp 650.000 /month</span>
+                <span class="arrow-icon">&gt;</span>
+            </div>
+            <div class="goal-card" data-goal="tech">
+                <span>New Tech Update</span>
+                <span class="goal-amount">Rp 900.000 /month</span>
+                <span class="arrow-icon">&gt;</span>
+            </div>
+            <div class="goal-card" data-goal="treats">
+                <span>Personal Treats</span>
+                <span class="goal-amount">Rp 300.000 /month</span>
+                <span class="arrow-icon">&gt;</span>
+            </div>
+        </div>
+        <div class="bottom-nav">
+            <div class="nav-item active"><span class="icon">🏠</span></div>
+            <div class="nav-item"><span class="icon">💳</span></div>
+            <div class="add-button">+</div>
+            <div class="nav-item"><span class="icon">🔍</span></div>
+            <div class="nav-item"><span class="icon">👤</span></div>
+        </div>
+    </div>
+
+    <div class="page" id="detail-page">
+        <div class="top-bar">
+            <span class="back-arrow">&larr;</span>
+            <h2>Personal Treats</h2>
+        </div>
+
+        <div class="balance-card">
+            <p>Available balance</p>
+            <h1 id="detail-balance">Rp 1.125.000</h1>
+            <p class="details-link">See details</p>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-item">
+                <p>Saving Target</p>
+                <h3 id="detail-target">Rp 1.500.000</h3>
+            </div>
+            <div class="info-item">
+                <p>Target Duration</p>
+                <h3 id="detail-duration">5 month</h3>
+            </div>
+        </div>
+
+        <h3>Recent Activities</h3>
+        <div class="activity-grid">
+            <div class="activity-box">
+                <div class="activity-icon-in"></div>
+                <p class="activity-amount">Rp 100.000</p>
+                <p class="activity-type">Money In</p>
+            </div>
+            <div class="activity-box">
+                <div class="activity-icon-out"></div>
+                <p class="activity-amount">Rp 25.000</p>
+                <p class="activity-type">Money Out</p>
+            </div>
+        </div>
+        
+        <div class="bottom-nav">
+            <div class="nav-item active"><span class="icon">🏠</span></div>
+            <div class="nav-item"><span class="icon">💳</span></div>
+            <div class="add-button">+</div>
+            <div class="nav-item"><span class="icon">🔍</span></div>
+            <div class="nav-item"><span class="icon">👤</span></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
